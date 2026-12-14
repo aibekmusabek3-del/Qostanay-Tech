@@ -1,0 +1,353 @@
+/*
+Theme Name: Qostanay Tech
+Template: storefront
+Author: Tamirlan and Aibek
+Version: 2.0.0
+Description: Electronics store.
+*/
+
+body {
+    background: #ffffff;
+    color: #252525;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.col-full {
+    max-width: 1240px;
+}
+
+.site-header {
+    background: #ffffff;
+    color: #252525;
+    border-bottom: 1px solid #dddddd;
+    padding-top: 24px;
+    margin-bottom: 0 !important;
+}
+
+.site-header .site-title a {
+    color: #b8272d !important;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+}
+
+.site-header .site-description {
+    color: #666666 !important;
+    font-size: 12px;
+}
+
+.site-header a,
+.main-navigation ul li a,
+.site-header-cart .cart-contents {
+    color: #252525 !important;
+}
+
+.main-navigation ul li a:hover,
+.main-navigation .current-menu-item > a {
+    color: #b8272d !important;
+}
+
+.main-navigation ul ul,
+.site-header-cart .widget_shopping_cart {
+    background: #ffffff !important;
+}
+
+.site-search input {
+    background: #f7f7f7;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    box-shadow: none;
+}
+
+.site-content {
+    padding-top: 24px;
+    padding-bottom: 40px;
+}
+
+h1, h2, h3, h4 {
+    color: #252525;
+    letter-spacing: normal;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.qt-intro {
+    margin-bottom: 24px;
+}
+
+.qt-intro h1 {
+    margin-bottom: 6px;
+}
+
+.qt-intro p {
+    color: #666666;
+    margin-bottom: 18px;
+}
+
+.qt-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.qt-category {
+    padding: 10px 16px;
+    border: 1px solid #dddddd;
+    border-radius: 3px;
+    color: #333333;
+    background: #ffffff;
+    text-decoration: none !important;
+}
+
+.qt-category:hover {
+    border-color: #b8272d;
+    color: #b8272d;
+}
+
+.qt-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.qt-section-heading h2 {
+    margin: 0;
+}
+
+.qt-section-heading a {
+    color: #b8272d;
+    font-size: 14px;
+}
+
+ul.products li.product {
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 3px;
+    padding: 15px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+ul.products li.product:hover {
+    border-color: #999999;
+}
+
+ul.products li.product img {
+    border-radius: 0;
+    margin-bottom: 15px;
+}
+
+ul.products li.product .woocommerce-loop-product__title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #252525;
+    min-height: 44px;
+}
+
+ul.products li.product .price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #252525 !important;
+    margin-bottom: 14px;
+}
+
+.button,
+button,
+input[type=submit],
+button.alt,
+.button.alt,
+.wc-block-components-button {
+    background: #b8272d;
+    color: #ffffff;
+    border-radius: 3px;
+    border: 0;
+    font-weight: 600;
+    box-shadow: none;
+}
+
+.button:hover,
+button:hover,
+input[type=submit]:hover,
+button.alt:hover,
+.button.alt:hover {
+    background: #992027;
+    color: #ffffff;
+}
+
+ul.products li.product .button {
+    width: 100%;
+    text-align: center;
+}
+
+a {
+    color: #333333;
+}
+
+a:focus,
+button:focus-visible,
+input:focus-visible {
+    outline-color: #b8272d;
+}
+
+.home .entry-header {
+    display: none;
+}
+
+.home.page:not(.page-template-template-homepage) .site-header {
+    margin-bottom: 0;
+}
+
+.qt-note {
+    margin-top: 30px;
+    padding: 18px 0;
+    border-top: 1px solid #dddddd;
+    font-size: 13px;
+    color: #666666;
+}
+
+.site-footer {
+    background: #f3f3f3;
+    border-top: 1px solid #dddddd;
+    color: #555555;
+    padding: 30px 0;
+}
+
+.site-footer a {
+    color: #444444;
+}
+
+@media (max-width: 768px) {
+    .site-content {
+        padding-top: 12px;
+    }
+
+    .site-header {
+        padding-top: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .qt-category {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    ul.products li.product {
+        padding: 10px;
+    }
+}
+/* Catalog improvements */
+ul.products li.product img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+}
+
+@media (min-width: 769px) {
+    .site-main ul.products.columns-4 li.product {
+        width: 23.5%;
+        margin-right: 2%;
+    }
+
+    .site-main ul.products.columns-4 li.product.last {
+        margin-right: 0;
+    }
+}
+
+.site-header {
+    padding-top: 20px;
+}
+
+.site-main ul.products li.product {
+    margin-bottom: 20px;
+}
+
+/* Store layout cleanup */
+
+.woocommerce #secondary,
+.woocommerce-page #secondary {
+    display: none;
+}
+
+.woocommerce #primary,
+.woocommerce-page #primary {
+    width: 100%;
+    float: none;
+    margin-right: 0;
+}
+
+.woocommerce-order {
+    max-width: 1000px;
+}
+
+/* Contact page and responsive layout */
+
+.page-id-74 .elementor {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#forminator-module-73 {
+    max-width: 760px;
+    margin-top: 24px;
+}
+
+#forminator-module-73 input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+#forminator-module-73 textarea {
+    background: #fff !important;
+    border: 1px solid #ccc !important;
+    border-radius: 4px !important;
+    padding: 12px !important;
+    box-shadow: none !important;
+}
+
+#forminator-module-73 textarea {
+    min-height: 100px;
+}
+
+#forminator-module-73 .forminator-button-submit {
+    background: #b8272d !important;
+    color: #fff !important;
+    border-radius: 4px !important;
+    padding: 12px 22px !important;
+}
+
+.tinv-wishlist .product-action button {
+    white-space: normal;
+    min-width: 100px;
+}
+
+@media (max-width: 767px) {
+    .page-id-74 .elementor {
+        width: 100%;
+    }
+
+    #forminator-module-73 {
+        max-width: 100%;
+    }
+
+    .tinv-wishlist .button {
+        max-width: 100%;
+        white-space: normal;
+    }
+
+    .woocommerce-cart-form,
+    .woocommerce-checkout {
+        max-width: 100%;
+    }
+}

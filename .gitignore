@@ -1,0 +1,8 @@
+wp-config.php
+.env
+*.sql
+*.zip
+*.log
+login.txt
+wp-content/uploads/
+wp-content/cache/
